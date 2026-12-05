@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Cybersecurity Tool — Suite de Ciberseguridad (PyQt6)
 
 *Developed by Ashleidy Archbold*
@@ -114,3 +115,6 @@ python main.py
 ```
 
 
+=======
+# Cybersecurity-Tool
+>>>>>>> 7a87800a34b0c684376d7d839365e44e55c4cc68
